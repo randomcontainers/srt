@@ -183,7 +183,7 @@ SRT attaches only Windows installers to its releases and does not sign its tags,
 
 ## Updates
 
-The project checks the releases of [Haivision/srt](https://github.com/Haivision/srt/releases) every 15 minutes. A release is picked up once it is 24 hours old; release candidates are skipped. The new version and the commit of its tag are then committed to `package.yml` and the images are rebuilt. Only the newest release is built; tags of older versions stay as they were last built.
+The project checks the releases of [Haivision/srt](https://github.com/Haivision/srt/releases) several times a day. A release is picked up once it is 24 hours old; release candidates are skipped. The new version and the commit of its tag are then committed to `package.yml` and the images are rebuilt. Only the newest release is built; tags of older versions stay as they were last built.
 
 The images of the current version are also rebuilt when the Ubuntu or Alpine base image changes, the default ones when a new FFmpeg image is published, and all of them at least every 7 days, so distro security fixes reach the current tags.
 
